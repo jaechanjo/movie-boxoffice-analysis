@@ -1,0 +1,22 @@
+# 비밀 정보
+.env
+.env.*
+!.env.example
+
+# 파이썬
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 수집 산출물 (재수집 가능)
+cache/
+data/raw/*
+!data/raw/.gitkeep
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

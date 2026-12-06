@@ -1,0 +1,13 @@
+requests>=2.32
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+scikit-learn>=1.5
+kiwipiepy>=0.18
+matplotlib>=3.8
+wordcloud>=1.9.3
+jupyterlab>=4.2
+ipykernel>=6.29
